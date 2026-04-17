@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+        <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+        <section class="gift-section">
+
+  <!-- CLICK TRIGGER -->
+  <div class="gift-box-trigger" onclick="revealGift()">
+    <img src="giftbox-removebg-preview.png" alt="Open Gift">
+    <p>Tap to reveal your gift 🎁</p>
+  </div>
+
+  <!-- GIFT CONTENT -->
+  <div class="gift-container hidden" id="giftContent">
+    <div class="gift-text">
+      <h2><span>Sometimes</span> the most meaningful gift is support.</h2>
+      <p>
+        Gift therapy allows you to offer someone professional mental health care
+        with thoughtfulness and respect.
+      </p>
+    </div>
+
+    <div class="gift-image">
+      <img src="handgift.png" alt="Gift membership">
+    </div>
+  </div>
+
+</section>
+<script>
+        function revealGift() {
+  const gift = document.getElementById("giftContent");
+  gift.classList.remove("hidden");
+}
+
+
+</script>
+</body>
+</html>
